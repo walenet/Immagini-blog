@@ -1,0 +1,70 @@
+/* TEMPLATE FUTURISTICO Caldo & Freddo - nato dalla pagina /videoconsulenza-caldaia/ (ID 53477, 8 dic 2026)
+   Uso: incollare come CSS di UNA singola pagina (mai globale). Vale per le pagine il cui contenuto e' dentro <article class="leak-guide">.
+   Struttura HTML: vedi README.md in questa cartella. */
+body:has(.leak-guide){overflow-x:hidden}
+body:has(.leak-guide) #main{background:#050b1a!important;padding:0!important}
+body:has(.leak-guide) .fusion-fullwidth:has(.leak-guide){padding:0!important}
+body:has(.leak-guide) .fusion-page-title-bar{background:#050b1a!important;border:0!important}
+body:has(.leak-guide) .fusion-page-title-bar a,body:has(.leak-guide) .fusion-page-title-bar .fusion-breadcrumbs,body:has(.leak-guide) .fusion-page-title-bar .fusion-breadcrumbs span{color:#9fd8ff!important}
+body:has(.leak-guide) #main .fusion-image-element:has(img[class*="wp-image-"]){display:none!important}
+body:has(.leak-guide) .fusion-page-title-bar h1,body:has(.leak-guide) h1.fusion-title-heading,body:has(.leak-guide) h1.title-heading-center{font-family:Arial,Helvetica,sans-serif!important;font-weight:800!important;font-style:normal!important;letter-spacing:-.02em!important;line-height:1.15!important;text-transform:none!important;color:#1a73ff!important;background:linear-gradient(90deg,#1a73ff,#8b5cf6)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;-webkit-text-stroke:0!important;text-shadow:none!important;-webkit-text-stroke-width:0!important;paint-order:normal!important;font-size:clamp(28px,5vw,48px)!important}
+.leak-guide{--ink:#e8f1ff;--muted:#a9bbd6;--cyan:#38e1ff;--gold:#ffc83d;--glass:rgba(255,255,255,.06);--glassline:rgba(140,200,255,.22);position:relative;overflow:hidden;width:100vw;max-width:100vw;margin:0 0 0 calc(50% - 50vw);padding:0 clamp(20px,5vw,84px) 64px;color:var(--ink);font:17px/1.8 Arial,sans-serif;overflow-wrap:anywhere;background:radial-gradient(900px 520px at 88% 0%,rgba(0,190,255,.30),transparent 62%),radial-gradient(760px 560px at 0% 30%,rgba(124,77,255,.28),transparent 62%),radial-gradient(820px 620px at 100% 72%,rgba(0,220,170,.18),transparent 62%),radial-gradient(700px 500px at 5% 95%,rgba(255,200,61,.10),transparent 62%),linear-gradient(180deg,#050b1a 0%,#0a1633 48%,#050b1a 100%)}
+.leak-guide::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background-image:linear-gradient(rgba(120,200,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(120,200,255,.07) 1px,transparent 1px);background-size:52px 52px;-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 90%);mask-image:linear-gradient(180deg,#000 0%,transparent 90%);animation:cfgrid 24s linear infinite}
+@keyframes cfgrid{to{background-position:0 52px,52px 0}}
+.leak-guide>*{position:relative;z-index:1}
+.leak-guide *{box-sizing:border-box;text-align:left!important}
+.leak-guide{text-align:left!important}
+.leak-guide h1,.leak-guide h2,.leak-guide h3{color:#fff;font-family:inherit;font-weight:800;line-height:1.18;letter-spacing:-.025em}
+.leak-guide .lg-main-title{font-size:clamp(34px,5vw,64px);margin:14px 0 22px;background:linear-gradient(90deg,#fff 30%,#7df0ff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.leak-guide h2{font-size:clamp(26px,3.2vw,40px);margin:0 0 22px}
+.leak-guide h3{font-size:22px;margin:12px 0}
+.leak-guide p{margin:0 0 20px;color:var(--ink)}
+.leak-guide strong{color:#fff}
+.leak-guide a{color:var(--cyan);text-underline-offset:4px}
+.leak-guide img{max-width:100%;height:auto;display:block}
+.lg-kicker{display:inline-block;color:var(--cyan);font-size:12px;letter-spacing:.2em;font-weight:800;text-transform:uppercase;padding:6px 12px;border:1px solid var(--glassline);border-radius:30px;background:rgba(56,225,255,.08)}
+.lg-hero{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(28px,4vw,64px);align-items:center;padding:clamp(28px,4vw,56px) 0 48px}
+.lg-lead{font-size:clamp(18px,1.6vw,22px);color:#fff}
+.lg-meta,.leak-guide .lg-meta{font-size:13px;color:var(--muted)}
+.lg-hero figure{position:relative;margin:0;border-radius:24px;overflow:hidden;border:1px solid rgba(56,225,255,.45);background:#050b1a;box-shadow:0 0 0 6px rgba(56,225,255,.06),0 0 70px rgba(56,225,255,.28),0 30px 80px rgba(0,0,0,.5)}
+.lg-hero figure::before{content:"VIDEOCHIAMATA · 20 MIN · LIVE";display:block;padding:12px 18px;font:700 11px/1 Arial,sans-serif;letter-spacing:.2em;color:#7df0ff;background:rgba(5,15,35,.92);border-bottom:1px solid rgba(56,225,255,.25)}
+.lg-hero figure::after{content:"";position:absolute;top:12px;right:18px;width:10px;height:10px;border-radius:50%;background:#ff4d6d;box-shadow:0 0 12px #ff4d6d;animation:cfpulse 1.6s ease-in-out infinite}
+@keyframes cfpulse{50%{opacity:.25;transform:scale(.8)}}
+.lg-hero img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:0;box-shadow:none}
+.lg-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:15px 28px;background:linear-gradient(135deg,#ffd84d,#ffab00);color:#08142b!important;font-weight:800;text-decoration:none!important;min-height:52px;box-shadow:0 0 28px rgba(255,190,0,.45),0 8px 24px rgba(0,0,0,.35);transition:transform .2s,box-shadow .2s}
+.lg-btn:hover{transform:translateY(-2px);box-shadow:0 0 42px rgba(255,190,0,.7),0 12px 30px rgba(0,0,0,.4);background:linear-gradient(135deg,#ffe27a,#ffb81f)}
+.lg-nav{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 36px}
+.lg-nav a{padding:9px 16px;border:1px solid var(--glassline);border-radius:30px;font-size:14px;text-decoration:none;background:var(--glass);color:#fff;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.lg-nav a:hover{border-color:var(--cyan);color:var(--cyan)}
+.lg-section{padding:48px 0;border-top:1px solid rgba(140,200,255,.14);scroll-margin-top:100px}
+.lg-note{background:linear-gradient(135deg,rgba(56,225,255,.13),rgba(124,77,255,.10));border:1px solid var(--glassline);border-left:4px solid var(--cyan);padding:24px 28px;border-radius:0 18px 18px 0;margin:24px 0;color:#fff}
+.lg-grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.lg-card{border:1px solid var(--glassline);border-radius:20px;padding:26px;background:var(--glass);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 10px 40px rgba(0,0,0,.25)}
+.lg-card p{font-size:15px;color:var(--ink)}
+.lg-num{display:inline-flex;background:rgba(56,225,255,.12);color:var(--cyan);border:1px solid rgba(56,225,255,.5);border-radius:50%;width:44px;height:44px;align-items:center;justify-content:center;font-weight:800;box-shadow:0 0 18px rgba(56,225,255,.35)}
+.leak-guide ul,.leak-guide ol{padding-left:24px;margin:0 0 24px}
+.leak-guide li{margin:10px 0;color:var(--ink)}
+.leak-guide li::marker{color:var(--cyan);font-weight:800}
+#prenota .lg-card{max-width:760px;border-color:rgba(255,200,61,.5);box-shadow:0 0 60px rgba(255,200,61,.14),0 10px 40px rgba(0,0,0,.3)}
+.lg-cta{background:linear-gradient(135deg,rgba(0,150,255,.28),rgba(124,77,255,.30));border:1px solid var(--glassline);padding:clamp(24px,3vw,40px);border-radius:24px;margin:40px 0;box-shadow:0 0 60px rgba(56,225,255,.12)}
+.lg-cta h2{color:#fff}
+.leak-guide details{border:1px solid var(--glassline);border-radius:14px;padding:18px 22px;margin:12px 0;background:var(--glass);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.leak-guide details[open]{border-color:var(--cyan);box-shadow:0 0 24px rgba(56,225,255,.15)}
+.leak-guide summary{font-weight:700;cursor:pointer;line-height:1.5;color:#fff}
+.leak-guide details p{margin:14px 0 0;color:var(--ink)}
+.lg-related-card{display:flex;flex-direction:column;text-decoration:none;border:1px solid var(--glassline);border-radius:18px;overflow:hidden;background:var(--glass)}
+.lg-related img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.lg-related-card>div{padding:20px}
+.lg-related-card>a{padding:0}
+.lg-related-card a{text-decoration:none}
+.lg-related strong{font-size:19px;line-height:1.4;display:block;color:#fff}
+.lg-related p{font-size:14px;color:var(--muted)!important;margin:10px 0}
+.vr-author-box{display:flex;align-items:center;gap:16px;margin:28px 0;padding:22px;border:1px solid var(--glassline);border-radius:20px;background:var(--glass);flex-wrap:wrap}
+.vr-author-box>img{width:100px;height:100px;min-width:100px;border-radius:50%;object-fit:cover;border:3px solid var(--cyan);box-shadow:0 0 24px rgba(56,225,255,.5)}
+.vr-author-box .vr-copy{flex:1;min-width:0;line-height:1.55}
+.vr-author-box p{font-size:15px;margin:4px 0 8px;color:var(--ink)!important}
+.leak-guide figcaption{font-size:13px;color:var(--muted)}
+.lg-sources{font-size:14px;color:var(--muted)}
+@media(max-width:900px){.lg-grid3{grid-template-columns:1fr}.lg-hero{grid-template-columns:1fr}.lg-hero figure{order:-1}}
+@media(max-width:760px){.leak-guide{font-size:16px;padding:0 18px 48px}.lg-hero{padding:20px 0 32px;gap:22px}.lg-section{padding:34px 0}.lg-btn{width:100%;padding:15px 20px}.lg-cta{padding:24px}.vr-author-box{padding:18px;gap:12px}.vr-author-box>img{width:80px;height:80px;min-width:80px}.lg-hero figure::before{font-size:10px;letter-spacing:.14em}}
+@media(prefers-reduced-motion:reduce){.leak-guide::before,.lg-hero figure::after{animation:none}.lg-btn{transition:none}}
